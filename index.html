@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية | مساعد شخصي | عماد ال قاسم</title>
+    
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Cairo', 'sans-serif'] },
+                    colors: {
+                        /* ألوان كلاسيكية تعكس التنظيم والموثوقية الإدارية */
+                        brand: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            400: '#818cf8',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            900: '#312e81',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f8fafc;
+            background-image: radial-gradient(circle at top right, #e0e7ff 0%, #f8fafc 100%);
+            min-height: 100vh;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #a5b4fc; border-radius: 10px; }
+        
+        /* Accordion Animations */
+        .accordion-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .accordion-content.is-open {
+            grid-template-rows: 1fr;
+        }
+        .accordion-inner {
+            overflow: hidden;
+        }
+        
+        .chevron-icon {
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .is-open .chevron-icon {
+            transform: rotate(180deg);
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-brand-500 selection:text-white pb-12">
+
+    <div class="container mx-auto max-w-3xl p-4 md:p-8 mt-4 md:mt-8">
+        
+        <!-- Profile Card (Hero) -->
+        <header class="bg-white/80 backdrop-blur-lg rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-white p-8 text-center fade-in-up relative overflow-hidden z-10">
+            <!-- Decorative background elements -->
+            <div class="absolute -top-24 -right-24 w-48 h-48 bg-brand-400/20 rounded-full blur-3xl -z-10"></div>
+            <div class="absolute -bottom-24 -left-24 w-48 h-48 bg-blue-400/20 rounded-full blur-3xl -z-10"></div>
+
+            <div class="w-24 h-24 mx-auto bg-gradient-to-tr from-brand-600 to-brand-400 rounded-full flex items-center justify-center text-white text-4xl shadow-lg mb-5 relative">
+                <i class="fas fa-calendar-check"></i>
+            </div>
+            
+            <h1 class="text-3xl font-bold text-slate-800 mb-1">عماد ال قاسم</h1>
+            <h2 class="text-xl text-brand-600 font-bold mb-2">مساعد شخصي عن بعد | مهام إدارية وتنظيمية</h2>
+            <h3 class="text-sm md:text-md text-slate-600 font-semibold mb-5 bg-slate-100/80 inline-block px-4 py-1.5 rounded-full border border-slate-200 shadow-sm"><i class="fas fa-check-double text-brand-500 ml-1"></i> دقة في التسجيل والمتابعة</h3>
+            
+            <br>
+            <!-- Objective Badge -->
+            <div class="inline-flex items-center gap-2 bg-gradient-to-r from-brand-50 to-indigo-50 text-brand-700 px-5 py-2.5 rounded-2xl text-sm font-bold border border-brand-100 shadow-sm mb-6 transition-transform hover:scale-105">
+                <i class="fas fa-laptop text-brand-500 text-lg"></i>
+                مستعد لاستقبال المهام الإدارية وإدارتها بفعالية
+            </div>
+
+            <!-- Quick Contacts -->
+            <div class="flex flex-wrap justify-center gap-3 md:gap-6 text-sm text-slate-500">
+                <a href="mailto:emadalqassim1@gmail.com" class="flex items-center gap-2 hover:text-brand-600 transition-colors">
+                    <i class="fas fa-envelope text-brand-400"></i> emadalqassim1@gmail.com
+                </a>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-wifi text-brand-400"></i> اتصال إنترنت ممتاز - جاهزية تامة
+                </span>
+            </div>
+        </header>
+
+        <!-- Brief Summary -->
+        <div class="text-center my-8 fade-in-up flex justify-center" style="animation-delay: 0.1s;">
+            <p class="text-slate-600 text-sm md:text-base leading-relaxed px-4 max-w-3xl font-semibold border-r-4 border-brand-400 pr-4 text-right bg-white/50 py-4 rounded-l-xl shadow-sm">
+                مستعد للعمل كمساعد شخصي عن بعد. أمتلك مهارات تنظيمية تمكنني من إدارة الوقت واستقبال المهام بسرعة. حريص جداً على دقة التسجيلات وتوثيق المهام اليومية، وأوظف خلفيتي التقنية لتلخيص الأعمال والمصاريف وتقديمها في قوالب وصفحات تفاعلية جميلة وواضحة تسهل عليك متابعة سير العمل.
+            </p>
+        </div>
+
+        <!-- Interactive Sections (Accordions) -->
+        <div class="space-y-4">
+            
+            <!-- Section 1: Core Responsibilities & Capabilities -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100/50 overflow-hidden fade-in-up hover:border-brand-200 transition-colors" style="animation-delay: 0.2s;">
+                <button onclick="toggleAccordion('tasks')" class="w-full px-6 py-5 flex justify-between items-center text-right focus:outline-none group is-open">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center group-hover:bg-brand-500 group-hover:text-white transition-colors">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-800 text-lg">المهام الإدارية التي أتقنها</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">التنظيم، التقارير، والتواصل</p>
+                        </div>
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 group-hover:bg-brand-50 group-hover:text-brand-500 transition-colors">
+                        <i id="icon-tasks" class="fas fa-chevron-down chevron-icon text-sm"></i>
+                    </div>
+                </button>
+                <div id="content-tasks" class="accordion-content is-open">
+                    <div class="accordion-inner">
+                        <div class="px-6 pb-6 pt-2">
+                            <div class="bg-slate-50 rounded-xl p-5 border border-slate-100">
+                                <ul class="space-y-4 text-sm text-slate-600">
+                                    <li class="flex items-start gap-3">
+                                        <i class="fas fa-file-invoice-dollar text-brand-500 mt-1 text-lg"></i>
+                                        <span class="font-medium"><strong class="text-slate-700">تسجيل المصاريف بدقة:</strong> حرص تام على توثيق المصاريف اليومية والبيانات بانتظام وبدون أخطاء.</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <i class="fas fa-list-ul text-brand-500 mt-1 text-lg"></i>
+                                        <span class="font-medium"><strong class="text-slate-700">التنظيم والتذكير:</strong> جدولة المهام، تعيين التذكيرات، وضمان سير العمل اليومي بسلاسة.</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <i class="fab fa-whatsapp text-brand-500 mt-1 text-lg"></i>
+                                        <span class="font-medium"><strong class="text-slate-700">التواصل السريع:</strong> الاستجابة لاستقبال المهام عبر الواتساب (تفريغ الرسائل الصوتية والنصية).</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <i class="fas fa-chart-pie text-brand-500 mt-1 text-lg"></i>
+                                        <span class="font-medium"><strong class="text-slate-700">ملخصات تفاعلية:</strong> إعداد تقارير يومية وملفات نهاية الشهر باستخدام خلفيتي التقنية لتكون على شكل واجهات وصفحات تفاعلية جميلة ومرتبة.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: Job Requirements Match -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100/50 overflow-hidden fade-in-up hover:border-brand-200 transition-colors" style="animation-delay: 0.3s;">
+                <button onclick="toggleAccordion('match')" class="w-full px-6 py-5 flex justify-between items-center text-right focus:outline-none group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center group-hover:bg-brand-500 group-hover:text-white transition-colors">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-800 text-lg">المهارات الشخصية والتوافق مع الوظيفة</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">لماذا أنا مستعد لهذا الدور؟</p>
+                        </div>
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 group-hover:bg-brand-50 group-hover:text-brand-500 transition-colors">
+                        <i id="icon-match" class="fas fa-chevron-down chevron-icon text-sm"></i>
+                    </div>
+                </button>
+                <div id="content-match" class="accordion-content">
+                    <div class="accordion-inner">
+                        <div class="px-6 pb-6 pt-2 grid grid-cols-1 md:grid-cols-2 gap-3">
+                            <div class="bg-slate-50 p-3 rounded-xl border border-slate-100 flex items-center gap-3">
+                                <i class="fas fa-layer-group text-brand-500 text-lg"></i>
+                                <span class="text-sm font-bold text-slate-700">مهارات تنظيمية عالية وإدارة فعالة للوقت</span>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-xl border border-slate-100 flex items-center gap-3">
+                                <i class="fas fa-bolt text-brand-500 text-lg"></i>
+                                <span class="text-sm font-bold text-slate-700">التواصل السريع والاستجابة للمهام</span>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-xl border border-slate-100 flex items-center gap-3">
+                                <i class="fas fa-lock text-brand-500 text-lg"></i>
+                                <span class="text-sm font-bold text-slate-700">الموثوقية التامة والحرص على دقة العمل</span>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-xl border border-slate-100 flex items-center gap-3">
+                                <i class="fas fa-language text-brand-500 text-lg"></i>
+                                <span class="text-sm font-bold text-slate-700">إجادة اللغة العربية (تحدثاً وكتابة)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3: Academic Background & Useful Skills -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100/50 overflow-hidden fade-in-up hover:border-brand-200 transition-colors" style="animation-delay: 0.4s;">
+                <button onclick="toggleAccordion('edu')" class="w-full px-6 py-5 flex justify-between items-center text-right focus:outline-none group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center group-hover:bg-brand-500 group-hover:text-white transition-colors">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-800 text-lg">التعليم والشهادات المساندة</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">أساس قوي يدعم عملي الإداري</p>
+                        </div>
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 group-hover:bg-brand-50 group-hover:text-brand-500 transition-colors">
+                        <i id="icon-edu" class="fas fa-chevron-down chevron-icon text-sm"></i>
+                    </div>
+                </button>
+                <div id="content-edu" class="accordion-content">
+                    <div class="accordion-inner">
+                        <div class="px-6 pb-6 pt-2 space-y-4">
+                            <!-- Degree -->
+                            <div class="bg-brand-50/30 p-4 rounded-xl border border-brand-50">
+                                <h4 class="font-bold text-slate-800 mb-1">بكالوريوس تقنية معلومات</h4>
+                                <p class="text-sm text-slate-500">جامعة إب (2020 - 2024)</p>
+                            </div>
+                            
+                            <!-- Key Diplomas supporting the role -->
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <h5 class="font-bold text-slate-800 mb-3">خبرات ومهارات تدعم دور المساعد الشخصي:</h5>
+                                <ul class="text-sm text-slate-600 space-y-3">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fas fa-code text-brand-400 mt-0.5"></i>
+                                        <span><strong>توظيف التقنية:</strong> استغلال خلفيتي كخريج IT في تنظيم البيانات وتلخيصها في صفحات وتقارير تفاعلية ذكية لتسهيل اتخاذ القرار.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fas fa-laptop text-brand-400 mt-0.5"></i>
+                                        <span><strong>دبلوم الرخصة الدولية (ICDL):</strong> إجادة تامة لبرامج Office لتنظيم المهام والجداول.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fas fa-keyboard text-brand-400 mt-0.5"></i>
+                                        <span><strong>سرعة إدخال البيانات:</strong> تضمن تفريغ الرسائل الصوتية والنصية وتسجيل المصاريف فورياً وبدون أخطاء.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Script for interactive accordions -->
+    <script>
+        function toggleAccordion(id) {
+            const content = document.getElementById(`content-${id}`);
+            const icon = document.getElementById(`icon-${id}`);
+            
+            // Toggle current
+            if (content.classList.contains('is-open')) {
+                content.classList.remove('is-open');
+                icon.parentElement.parentElement.classList.remove('is-open');
+            } else {
+                // Close all others first
+                document.querySelectorAll('.accordion-content').forEach(el => el.classList.remove('is-open'));
+                document.querySelectorAll('.group').forEach(el => el.classList.remove('is-open'));
+                
+                // Open clicked
+                content.classList.add('is-open');
+                icon.parentElement.parentElement.classList.add('is-open');
+            }
+        }
+    </script>
+</body>
+</html>
